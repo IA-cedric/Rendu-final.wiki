@@ -1,6 +1,11 @@
 Ce wiki recense tous les documents à rendre pour le projet Cedric. 
 1. Le cahier des charges 
+
+Vous trouverez le cahier des charges dans la branche "documents".
+
 2. Le plan de développement 
+
+Vous trouverez le cahier des charges dans la branche "documents".
 
 3. Plan de test
 
